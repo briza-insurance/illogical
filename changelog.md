@@ -1,5 +1,9 @@
 # illogical changelog
 
+## 3.0.1
+
+- Dependency updates
+
 ## 3.0.0
 
 - Remove bytecode implementation
